@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:"static/chunks/756-2576d9de8ed0138c.js"
+5:"static/chunks/472-94ec19e2a274f7b2.js"
+6:"static/chunks/app/%5Bsection%5D/page-ab240f1281597f23.js"
+7:I[1472,["756","$4","472","$5","910","$6"],"Header"]
+8:I[8500,["756","$4","472","$5","910","$6"],""]
+9:I[1472,["756","$4","472","$5","910","$6"],"Footer"]
+10:I[8092,["756","$4","472","$5","910","$6"],"default"]
+11:I[484,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:I[6869,[],"IconMark"]
+:HL["/_next/static/css/ce0dd19986df0fdd.css","style"]
+:HL["/_next/static/css/c69ef43650cb544c.css","style"]
+:HL["/_next/static/css/d20ff2bd0a094c12.css","style"]
+:HL["/_next/static/css/81ab6d9ab795619d.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"interior sky","children":[["$","$L7",null,{}],["$","main",null,{"className":"canvas","children":["$","section",null,{"className":"about","children":[["$","div",null,{"className":"title","children":[["$","span",null,{"className":"eyebrow","children":"QIAO JINGJING"}],["$","h1",null,{"children":"关于我"}]]}],["$","div",null,{"className":"profile","children":[["$","$L10",null,{}],["$","div",null,{"className":"bio","children":[["$","h2",null,{"children":"我是乔静静。"}],["$","p",null,{"children":"把一件事做到大家预期的水准，能让我赢得信任。我更想知道的是，如果一开始大家都觉得我做不到，我能不能把它做成？"}],["$","p",null,{"children":"我在大学读金融学，第一次创业却是做无人机科普。我一个人做了 75 条短视频，也在直播里回答大家关于飞行执照的问题。其中 3 条视频的播放量过了百万。"}],["$","p",null,{"children":["大三，我创立了",["$","$L8",null,{"href":"/nexera/","children":"新域致盛工作室"}],"。自己会剪一条短片，和让 22 个人都知道怎么接手，是两道不同的题。于是有了给团队写的短剧手册，也有了我站上讲台的那三个小时。"]}],["$","p",null,{"children":"做 AI 产品时，我最在意那些听起来很小的问题。比如，用户工作到一半被迫重开一段对话，他会丢掉什么？这也是我在美团处理了 870 多条工单后，带给产品和研发同学的一个问题。"}],["$","div",null,{"className":"links","children":[["$","$L8",null,{"className":"text-link","href":"/catdesk/","children":["看这次产品复盘 ",["$","svg",null,{"aria-hidden":"true","width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(0deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]]}],["$","$L8",null,{"href":"/experience/","children":["个人经历 ",["$","svg",null,{"aria-hidden":"true","width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(0deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]]}]]}]]}]]}],["$","div",null,{"className":"actions resume","children":[["$","a",null,{"className":"pill primary","href":"/jingjing-qiao.pdf","target":"_blank","rel":"noopener","children":["查看简历 ",["$","svg",null,{"aria-hidden":"true","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(-45deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]]}],["$","a",null,{"className":"pill","href":"/jingjing-qiao.pdf","download":"乔静静-AI产品与运营.pdf","children":["下载简历 ",["$","svg",null,{"aria-hidden":"true","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(90deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]]}]]}]]}]}],["$","div",null,{"className":"bottom","children":[["$","$L8",null,{"href":"/","children":[["$","svg",null,{"aria-hidden":"true","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(180deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]," 返回首页"]}],["$","svg",null,{"aria-hidden":"true","width":22,"height":22,"viewBox":"0 0 40 40","fill":"currentColor","children":[["$","path",null,{"d":"M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0"}],["$","path",null,{"d":"M8 8l12 10L32 8 22 20l10 12-12-10L8 32l10-12Z"}]]}],["$","$L8",null,{"href":"/work/","children":["精选作品"," ",["$","svg",null,{"aria-hidden":"true","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","style":{"transform":"rotate(0deg)"},"children":["$","path",null,{"d":"M2 12H22M14 4L22 12L14 20","stroke":"currentColor","strokeWidth":"1.7"}]}]]}]]}],["$","$L9",null,{}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/81ab6d9ab795619d.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"section","t":"d","k":"about","s":["_not-found","_global-error"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ce0dd19986df0fdd.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c69ef43650cb544c.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/d20ff2bd0a094c12.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","div",null,{"className":"home sky","children":[["$","$L7",null,{}],["$","main",null,{"className":"cta","children":[["$","div",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"没有找到这一页"}],["$","div",null,{"className":"actions","children":["$","$L8",null,{"className":"pill primary","href":"/","children":"返回首页"}]}]]}],["$","$L9",null,{}]]}],[]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"关于我 · 乔静静"}],["$","meta","1",{"name":"description","content":"从美团 CatDesk 智能客服，到新域致盛工作室。我是乔静静，来体验时间管家与短剧分镜台，看看我如何从用户的问题出发做产品。"}],["$","link","2",{"rel":"icon","href":"/mark.svg"}],["$","$L19","3",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$b"}},"u":"$@1b","b":"HxcNC1RSQbOPXokYGcFGL"}
+13:null
+b:300
+1b:true
+b:C
+d:"$undefined"
+a:"$undefined"
+1a:"$undefined"
+14:"$undefined"

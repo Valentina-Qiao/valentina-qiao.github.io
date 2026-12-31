@@ -1,0 +1,7 @@
+:HL["/_next/static/css/ce0dd19986df0fdd.css","style"]
+:HL["/_next/static/css/c69ef43650cb544c.css","style"]
+:HL["/_next/static/css/d20ff2bd0a094c12.css","style"]
+:HL["/_next/static/css/81ab6d9ab795619d.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"workshop","s":["_not-found","_global-error"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"HxcNC1RSQbOPXokYGcFGL","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
