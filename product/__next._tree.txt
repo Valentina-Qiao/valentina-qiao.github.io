@@ -1,8 +1,7 @@
-:HL["/_next/static/css/ce0dd19986df0fdd.css","style"]
-:HL["/_next/static/css/c69ef43650cb544c.css","style"]
-:HL["/_next/static/css/91be4aff94b0d05c.css","style"]
-:HL["/_next/static/css/81ab6d9ab795619d.css","style"]
+:HL["/_next/static/css/252da3c381ba76d3.css","style"]
+:HL["/_next/static/css/d259fd66fd0008ff.css","style"]
+:HL["/fonts/lxgw-wenkai.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/sky-grid.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"product","s":["_not-found","_global-error"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"-rm4lP9W-0mFPySSBM-jO","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"JLnSxkdXtLYnl3qYuvE-3","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,3 +1,13 @@
+/* The portfolio and the standalone demo both load this stylesheet. */
+@font-face {
+  font-family:"LXGW WenKai Web";
+  src:url("./fonts/lxgw-wenkai.woff2") format("woff2");
+  font-display:swap;
+}
+:root {
+  --site-font:"LXGW WenKai Web","LXGW WenKai","霞鹜文楷","Kaiti SC",KaiTi,"PingFang SC","Microsoft YaHei",serif;
+}
+
 /* Native cursors stay responsive while the canvas settles behind them. */
 @media (any-hover:hover) and (any-pointer:fine) and (forced-colors:none) {
   html, body, dialog, dialog::backdrop {
